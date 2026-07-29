@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>España | Sitio turistico</title>
+  <meta name="description" content="Sitio web informativo sobre un destino turistico.">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="shortcut icon" href="img/bandera.png" type="image/x-icon">
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header class="cabecera" style="color:#fff;">
+    <div class="contenedor cabecera__interior">
+      <a href="#inicio" class="logo">España</a>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav"  > 
+        <ul class="nav__lista" style="color:#fff;">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#atractivos">Atractivos</a></li>
+          <li><a href="#comida">Comida</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- CARRUSEL -->
+    <section class="carrusel" id="inicio" aria-label="Imagenes del destino">
+      <div class="carrusel__pista" id="carruselPista">
+
+        <!-- Diapositiva: sustituir la imagen y el texto -->
+        <article class="diapositiva">
+          <img src="img/carrusel_1.jpg" alt="Vista panoramica de Barcelona">
+          <div class="diapositiva__texto">
+            <h1> Barcelona </h1>
+            <p>Ciudad modernista, famosa por la arquitectura de Gaudí y su vibrante ambiente mediterráneo.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/carrusel_2.webp" alt="Zona arqueologica del destino">
+          <div class="diapositiva__texto">
+            <h1> Madrid </h1>
+            <p>Capital de España y centro político, cultural y artístico del país.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/Descargas/Valencia_españa.jpg" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1>Valencia</h1>
+            <p>Reconocida por la Ciudad de las Artes y las Ciencias y por ser la cuna de la paella.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/cordoba_espala.webp" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Córdoba </h1>
+            <p>Destaca por su histórica Mezquita-Catedral y su legado andalusí.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/sevilla2.webp" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1>Sevilla</h1>
+            <p>Cuna del flamenco y conocida por su impresionante catedral y la Giralda..</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/Zaragoza_España.webp" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Zaragoza </h1>
+            <p>Ciudad histórica atravesada por el río Ebro y hogar de la Basílica del Pilar.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/granada_españa.webp" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Granada </h1>
+            <p>Famosa por la majestuosa Alhambra y su rica herencia árabe.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/palma_de_mallorca.jpg" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Palma de Mallorca </h1>
+            <p>Capital de las Islas Baleares, conocida por sus playas y su imponente catedral.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/cuenca.jpg" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Cuenca</h1>
+            <p>Destaca por sus emblemáticas Casas Colgadas y su casco histórico medieval.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/toledo_españa.jpg" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Toledo </h1>
+            <p>Conocida como la "Ciudad de las Tres Culturas" por su convivencia histórica de cristianos, judíos y musulmanes.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/salamanca.jpeg" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Salamanca</h1>
+            <p>Ciudad universitaria con una de las universidades más antiguas y prestigiosas de Europa</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/alicante_españa.webp" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1>Alicante</h1>
+            <p>Destino costero famoso por sus playas, el Castillo de Santa Bárbara y su clima mediterráneo.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/bilbao2.webp" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Bilbao </h1>
+            <p>Ciudad moderna reconocida por el Museo Guggenheim y su transformación urbana.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/santiago_de_compostela_españa.jpg" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Santiago de Compostela </h1>
+            <p>Meta del famoso Camino de Santiago y uno de los principales centros de peregrinación del mundo.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/caceres_españa.jpg" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Cáceres </h1>
+            <p>Ciudad medieval declarada Patrimonio de la Humanidad por la UNESCO.</p>
+          </div>
+        </article>
+
+        <article class="diapositiva">
+          <img src="img/cadiz_españa.jpg" alt="Playa del destino">
+          <div class="diapositiva__texto">
+            <h1> Cádiz</h1>
+            <p>Una de las ciudades más antiguas de Europa Occidental, famosa por sus playas y su tradición marinera.</p>
+          </div>
+        </article>
+
+      </div>
+
+      <button class="carrusel__flecha carrusel__flecha--izq" id="btnAnterior" aria-label="Imagen anterior">&#10094;</button>
+      <button class="carrusel__flecha carrusel__flecha--der" id="btnSiguiente" aria-label="Imagen siguiente">&#10095;</button>
+
+      <div class="carrusel__puntos" id="carruselPuntos"></div>
+    </section>
+
+    <!-- HISTORIA -->
+    <section class="seccion" id="historia">
+      <div class="contenedor">
+        <p class="seccion__etiqueta">Sobre el lugar</p>
+        <h2 class="seccion__titulo">Historia y origen</h2>
+
+        <div class="dos-columnas">
+          <div class="dos-columnas__texto">
+            <p>España es un país situado en el suroeste de Europa, en la península ibérica, reconocido por su riqueza histórica, cultural y natural. Su capital es Madrid y está conformado por 17 comunidades autónomas, cada una con tradiciones, gastronomía y patrimonio propios. Además, cuenta con una gran diversidad de paisajes que incluyen playas, montañas, islas y parques naturales.</p>
+            <p>A lo largo de su historia, España ha sido escenario de importantes civilizaciones como la romana, la musulmana y la cristiana, dejando un valioso legado arquitectónico y artístico. Monumentos como la Alhambra de Granada, la Sagrada Familia de Barcelona y la Catedral de Santiago de Compostela reflejan su riqueza cultural. El país también es conocido por sus festividades tradicionales, el flamenco, la gastronomía y el fútbol, elementos que forman parte de su identidad.</p>
+            <p>En la actualidad, España es una de las principales economías y destinos turísticos de Europa, recibiendo millones de visitantes cada año. Su excelente infraestructura, su clima mediterráneo y la hospitalidad de su gente la convierten en un lugar ideal para conocer, estudiar, trabajar o disfrutar de unas vacaciones. La combinación de historia, modernidad y belleza natural hace de España un país único y atractivo para personas de todo el mundo.</p>
+
+            <ul class="lista-datos">
+              <li><strong>Capital</strong><span>Madrid</span></li>
+              <li><strong>Idioma</strong><span>Castellano y otras lenguas regionales</span></li>
+              <li><strong>Moneda</strong><span>Euro (EUR)</span></li>
+              <li><strong>Clima</strong><span>Templado, mediterráneo y atlántico</span></li>
+              <li><strong>Población</strong><span>Approximadamente 47 millones de habitantes</span></li>
+              <li><strong>Superficie</strong><span>505,990 km²</span></li>
+              <li><strong>Continente</strong><span>Europa</span></li>
+            </ul>
+          </div>
+
+          <figure class="dos-columnas__figura">
+            <img src="img/españa11.webp" alt="Imagen del pais">
+            <figcaption>Capital de España</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATRACTIVOS -->
+    <section class="seccion seccion--gris" id="atractivos">
+      <div class="contenedor">
+        <p class="seccion__etiqueta">Que visitar</p>
+        <h2 class="seccion__titulo">Principales lugares atractivos</h2>
+
+        <div class="tarjetas">
+
+          <!-- Tarjeta: duplicar este bloque para agregar mas atractivos -->
+          <article class="tarjeta">
+            <img src="img/la_sagrada_familia.jpg" alt="Atractivo turistico uno">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta">Barcelona</span>
+              <h3>La Sagrada Familia</h3>
+              <p>Basílica diseñada por Antoni Gaudí y uno de los monumentos más emblemáticos de España.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/la_alhambra.jpg" alt="Atractivo turistico dos">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta">Granada</span>
+              <h3> La Alhambra</h3>
+              <p>Impresionante complejo palaciego de origen islámico, declarado Patrimonio de la Humanidad por la UNESCO.</p>
+            </div>
+          </article>
+
+            <article class="tarjeta">
+            <img src="img/plaza_mayor_españa.jpg" alt="Atractivo turistico tres">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta">Madrid</span>
+              <h3> Plaza Mayor</h3>
+              <p>Histórica plaza rodeada de edificios tradicionales, ideal para disfrutar de la cultura y gastronomía madrileña.</p>
+            </div>
+          </article>
+
+            <article class="tarjeta">
+            <img src="img/mezquita_españa.jpg" alt="Atractivo turistico cuatro">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Córdoba </span>
+              <h3> Mezquita-Catedral de Córdoba </h3>
+              <p>Monumento único que combina la arquitectura islámica y cristiana en un solo edificio.</p>
+            </div>
+          </article>
+
+            <article class="tarjeta">
+            <img src="img/plaza_de_españa.jpg" alt="Atractivo turistico cinco">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Sevilla</span>
+              <h3>Plaza de España</h3>
+              <p>Espectacular plaza de estilo regionalista, famosa por sus canales, puentes y coloridos azulejos.</p>
+            </div>
+          </article>
+
+            <article class="tarjeta">
+            <img src="img/basilica_de_pilar_españa.jpg" alt="Atractivo turistico seis">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta">Zaragoza</span>
+              <h3>Basílica de Pilar</h3>
+              <p>Uno de los principales templos religiosos de España y símbolo de la ciudad.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/santiago_de_compostela_españa11.jpg" alt="Atractivo turistico siete">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Santiago de Compostela</span>
+              <h3> Catedral de Santiago de Compostela</h3>
+              <p>Destino final del Camino de Santiago y uno de los centros de peregrinación más importantes del mundo.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/las_artes.jpeg" alt="Atractivo turistico ocho">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Valencia</span>
+              <h3> Ciudad de las artes y las ciencias</h3>
+              <p>Moderno complejo arquitectónico dedicado a la ciencia, la tecnología y el entretenimiento.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/palmas_de_mallorca.jpg" alt="Atractivo turistico nueve">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Palma de Mallorca</span>
+              <h3> Catedral de Palma de Mallorca</h3>
+              <p>Majestuosa catedral gótica situada frente al mar Mediterráneo, conocida como "La Seu".</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/Museo_Guggenheim.webp" alt="Atractivo turistico diez">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Bilbao</span>
+              <h3> Museo Guggenheim</h3>
+              <p>Ícono de la arquitectura contemporánea que alberga importantes exposiciones de arte moderno y contemporáneo.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/park_guell.jpg" alt="Atractivo turistico diez">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Barcelona </span>
+              <h3> Park Güell</h3>
+              <p>Parque diseñado por Antoni Gaudí, famoso por sus coloridos mosaicos, esculturas y vistas panorámicas de la ciudad.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/parque_nacional.jpg" alt="Atractivo turistico diez">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Tenerife</span>
+              <h3> Parque Nacional de Teide</h3>
+              <p>Espacio natural declarado Patrimonio de la Humanidad por la UNESCO, donde se encuentra el volcán Teide, el pico más alto de España.</p>
+            </div>
+          </article>
+
+
+        </div>
+      </div>
+    </section> 
+
+    <!-- Comida Tipica -->
+    <section class="seccion" id="comida">
+      <div class="contenedor">
+        <p class="seccion__etiqueta">Que probar</p>
+        <h2 class="seccion__titulo">Comida típica española</h2>
+
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <img src="img/Crema_catalana__2.webp" alt="Atractivo turistico uno">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta">Barcelona</span>
+              <h3> Crema Catalana</h3>
+              <p>Deliciosa tarta cremosa con una capa crujiente de azúcar, originaria de la región de Cataluña.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/paella-caracoles-m.jpg" alt="Atractivo turistico dos">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta">Valencia</span>
+              <h3> Paella Valenciana</h3>
+              <p>Plato típico de la región de Valencia, conocido por su combinación de arroz, mariscos y especias.</p>
+            </div>
+          </article>
+
+            <article class="tarjeta">
+            <img src="img/cocido_madrileño.jpg" alt="Atractivo turistico tres">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta">Madrid</span>
+              <h3> Cocido Madrileño</h3>
+              <p>Tradicional guiso elaborado con garbanzos, carnes, chorizo, morcilla y verduras.</p>
+            </div>
+          </article>
+
+            <article class="tarjeta">
+            <img src="img/salmorejo.jpg" alt="Atractivo turistico cuatro">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Córdoba </span>
+              <h3> Salmorejo Cordobés </h3>
+              <p>Crema fría de tomate con pan, aceite de oliva, huevo duro y jamón serrano.</p>
+            </div>
+          </article>
+
+            <article class="tarjeta">
+            <img src="img/gazpacho.jpg" alt="Atractivo turistico cinco">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Sevilla</span>
+              <h3> Gaspacho Andaluz </h3>
+              <p>Sopa fría de tomate, pepino, pimiento, ajo y aceite de oliva, ideal para el verano.</p>
+            </div>
+          </article>
+
+            <article class="tarjeta">
+            <img src="img/pulpo.jpg" alt="Atractivo turistico seis">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta">Santiago de Compostela</span>
+              <h3>Pulpo a la Gallega</h3>
+              <p>Pulpo cocido servido con aceite de oliva, sal gruesa y pimentón sobre rodajas de papa.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/tortilla-espan-ola-potato-omelet.jpg" alt="Atractivo turistico siete">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Madrid </span>
+              <h3> Tortilla Española</h3>
+              <p>Deliciosa tortilla hecha con huevos, cebolla y patata, típica de la región de Madrid.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/jamon-iberico.jpg" alt="Atractivo turistico ocho">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Salamanca </span>
+              <h3> Jamón Ibérico</h3>
+              <p>Embutido de alta calidad obtenido del cerdo ibérico, reconocido por su sabor y textura.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/ensaimada.jpg" alt="Atractivo turistico nueve">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Palma de Mallorca </span>
+              <h3> Ensaimada</h3>
+              <p>Dulce tradicional de masa esponjosa y ligera, espolvoreado con azúcar glas.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/fideua.jpg" alt="Atractivo turistico diez">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Valencia</span>
+              <h3> Fideuá</h3>
+              <p>Plato típico de la región de Valencia, similar a la paella pero con fideos en lugar de arroz.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/pescaito_frito.jpg" alt="Atractivo turistico diez">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Cádiz </span>
+              <h3> Pescaíto Frito </h3>
+              <p>Selección de pescados pequeños rebozados y fritos, muy popular en la costa andaluza.</p>
+            </div>
+          </article>
+
+          <article class="tarjeta">
+            <img src="img/pimientos_rellenos.jpg" alt="Atractivo turistico diez">
+            <div class="tarjeta__cuerpo">
+              <span class="etiqueta"> Bilbao</span>
+              <h3> Pimientos del Piquillo Rellenos </h3>
+              <p>Pimientos rellenos de carne o mariscos, acompañados de una suave salsa.</p>
+            </div>
+          </article>
+
+
+        </div>
+      </div>
+    </section> 
+
+    <!-- GALERIA -->
+    <section class="seccion" id="galeria">
+      <div class="contenedor">
+        <p class="seccion__etiqueta">Imagenes</p>
+        <h2 class="seccion__titulo">Galeria</h2>
+
+        <div class="galeria">
+          <img src="img/spotify_camp_nou.webp" alt="Fotografia uno del destino">
+          <img src="img/11.jpg" alt="Fotografia dos del destino">
+          <img src="img/bernabeu.jpg" alt="Fotografia tres del destino">
+          <img src="img/12.jpg" alt="Fotografia cuatro del destino">
+          <img src="img/13.webp" alt="Fotografia cinco del destino">
+          <img src="img/14.jpg" alt="Fotografia seis del destino">
+          <img src="img/15.jpg" alt="Fotografia siete del destino">
+          <img src="img/16.jpg" alt="Fotografia ocho del destino">
+          <img src="img/17.webp" alt="Fotografia nueve del destino">
+          <img src="img/20.jpg" alt="Fotografia diez del destino">
+          <img src="img/18.jpg" alt="Fotografia once del destino">
+          <img src="img/19.webp" alt="Fotografia doce del destino">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- PIE DE PAGINA -->
+  <footer class="pie">
+    <div class="contenedor pie__interior">
+      <div>
+        <p class="logo logo--pie"> ESPAÑA </p>
+        <p class="pie__texto">Proyecto escolar de sitio web turistico.</p>
+      </div>
+      <div>
+        <h4>Secciones</h4>
+        <ul>
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#historia">Historia</a></li>
+          <li><a href="#atractivos">Atractivos</a></li>
+          <li><a href="#comida">Comida</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Informacion</h4>
+        <ul>
+          <li>Autor: Jahiry Belén Paz</li>
+          <li>Sección: III BTPI</li>
+          <li> Fecha: 28-07-2026</li>
+        </ul>
+      </div>
+    </div>
+    <p class="pie__creditos">2026 - derechos de autor</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>   
